@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ynpwznn5jp-hue.github.io/study-decks/sitemap.xml
